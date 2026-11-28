@@ -34,8 +34,8 @@ ablations.
 - On DDXPlus, a classifier given only the evidence the agent elicited was right 82–100 % of the time, while the LLM was
   right 41–61 %. Reasoning, not information gathering, was the bottleneck.
 
-The full analysis is in [`high_risk_sequential_diagnosis.ipynb`](high_risk_sequential_diagnosis.ipynb), and a summary
-is in the slides ([`high_risk_slides.pdf`](high_risk_slides.pdf)).
+The full analysis is in [`Code notebook.ipynb`](Code%20notebook.ipynb), and a summary is in the slides
+([`Presentation.pptx`](Presentation.pptx)).
 
 ## Data (public, no new dataset created)
 
@@ -104,8 +104,8 @@ src/
 data/processed/ structured evaluation cases (MedCaseReasoning + DDXPlus)
 results/        all encounter logs, audits and judge outputs
 figs/           figures used in the notebook
-high_risk_sequential_diagnosis.ipynb   executed analysis notebook
-high_risk_slides.pptx / .pdf           presentation
+Code notebook.ipynb   executed analysis notebook
+Presentation.pptx     presentation slides
 ```
 
 ## Limitations
