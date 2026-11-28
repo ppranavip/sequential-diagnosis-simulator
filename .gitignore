@@ -1,0 +1,11 @@
+# raw datasets (large; download with the commands in README.md)
+data/raw/
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / Office temp files
+.DS_Store
+~$*

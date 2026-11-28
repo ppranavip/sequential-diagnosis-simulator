@@ -1,0 +1,20 @@
+  rejudged 50
+  rejudged 100
+  rejudged 150
+  rejudged 200
+  rejudged 250
+  rejudged 300
+  rejudged 350
+  rejudged 400
+  rejudged 450
+  rejudged 500
+  rejudged 550
+  rejudged 600
+  rejudged 650
+rejudged 666 episodes (judge v3)
+saved audit_patient: 240 rows
+saved audit_gate: 80 rows
+saved failure_taxonomy: 349 rows
+/Users/pabbisetty.pranavi/Documents/MSAI/ai-in-healthcare/high-risk-project/src/analysis.py:144: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  s = d.groupby("judge_score", group_keys=False).apply(lambda g: g.sample(min(per, len(g)), random_state=seed))
+wrote /Users/pabbisetty.pranavi/Documents/MSAI/ai-in-healthcare/high-risk-project/results/judge_validation.csv

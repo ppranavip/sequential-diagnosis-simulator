@@ -1,0 +1,7 @@
+[pilot] 6 jobs, 0 done, 6 to run
+  [1/6] PMC8935340 single             qwen3.5-9b  neutral          top1=0 top5=0 acts= 6 $ 3163   218s  eta 0.3h  | pred: Acute Ischemic Stroke with Hemorrhagic T | gold: neurosyphilis
+  [2/6] PMC8935340 panel              qwen3.5-9b  neutral          top1=1 top5=1 acts= 7 $ 2950   273s  eta 0.3h  | pred: Neurosyphilis | gold: neurosyphilis
+  [3/6] PMC6519503 single             qwen3.5-9b  neutral          top1=0 top5=1 acts= 5 $ 1170   156s  eta 0.2h  | pred: Non-Seminomatous Germ Cell Tumor (NSGCT) | gold: Primary testicular lymphoma
+  [4/6] PMC6519503 panel              qwen3.5-9b  neutral          top1=0 top5=0 acts= 6 $ 1370   217s  eta 0.1h  | pred: Non-Seminomatous Germ Cell Tumor of the  | gold: Primary testicular lymphoma
+  [5/6] PMC6230635 single             qwen3.5-9b  neutral          top1=0 top5=1 acts= 7 $ 1562   242s  eta 0.1h  | pred: Gartner's Duct Cyst causing Small Bowel  | gold: Enteric duplication cyst
+  [6/6] PMC6230635 panel              qwen3.5-9b  neutral          top1=1 top5=1 acts= 4 $ 1100   143s  eta 0.0h  | pred: Intestinal Duplication Cyst causing Smal | gold: Enteric duplication cyst
